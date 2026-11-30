@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Gig</title>
+    <link rel="stylesheet" href="/styles/employee-dashboard.css">
+    <link rel="stylesheet" href="/styles/create-gig.css">
+</head>
+
+<body class="dashboard_page create_gig_page">
+    <aside class="dashboard_sidebar user_dashboard_sidebar">
+        <a class="sidebar_quick_button" href="/pages/user-dashboard.html" aria-label="Open dashboard menu">
+            <span></span><span></span><span></span><span></span>
+        </a>
+
+        <div class="sidebar_profile">
+            <div class="sidebar_avatar" id="sidebarAvatar">SHS</div>
+            <h2 id="sidebarName">Sayed Hasan Sami</h2>
+            <span class="sidebar_profile_chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                </svg>
+            </span>
+        </div>
+
+        <a class="sidebar_create_button" href="/pages/create-gig.html">
+            <span class="sidebar_create_left">
+                <span class="sidebar_create_icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m12 20 9-9"></path>
+                        <path d="m15.5 5.5 3 3"></path>
+                        <path d="M4 20h6"></path>
+                    </svg>
+                </span>
+                <span>Create a gig</span>
+            </span>
+            <span class="sidebar_create_action" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m12 20 9-9"></path>
+                    <path d="m15.5 5.5 3 3"></path>
+                </svg>
+            </span>
+        </a>
+
+        <nav class="sidebar_nav sidebar_nav_primary" aria-label="Dashboard navigation">
+            <a class="sidebar_link" href="/pages/user-dashboard.html">
+                <span class="sidebar_link_left">
+                    <span class="sidebar_icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 12h4"></path>
+                            <path d="M8 12l2-5 3 10 2-5h5"></path>
+                        </svg>
+                    </span>
+                    <span>Insights</span>
+                </span>
+            </a>
+
+            <div class="sidebar_group is-open">
+                <button class="sidebar_link sidebar_group_button" type="button" aria-expanded="true"
+                    aria-controls="userProjectsSubmenu">
+                    <span class="sidebar_link_left">
+                        <span class="sidebar_icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M4 7.5A2.5 2.5 0 0 1 6.5 5H10l2 2h5.5A2.5 2.5 0 0 1 20 9.5v8A2.5 2.5 0 0 1 17.5 20h-11A2.5 2.5 0 0 1 4 17.5z">
+                                </path>
+                            </svg>
+                        </span>
+                        <span>Manage projects</span>
+                    </span>
+                    <span class="sidebar_chevron" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m18 15-6-6-6 6"></path>
+                        </svg>
+                    </span>
+                </button>
+
+                <div class="sidebar_submenu" id="userProjectsSubmenu">
+                    <a class="sidebar_subitem" href="/pages/explore-projects.html">Explore projects</a>
+                    <a class="sidebar_subitem" href="#my-projects">My projects</a>
+                </div>
+            </div>
+
+            <a class="sidebar_link" href="/pages/tasks.html">
+                <span class="sidebar_link_left">
+                    <span class="sidebar_icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="5" width="16" height="14" rx="2"></rect>
+                            <path d="M8 3v4"></path>
+                            <path d="M16 3v4"></path>
+                            <path d="M8 11h8"></path>
+                            <path d="m9 15 2 2 4-4"></path>
+                        </svg>
+                    </span>
+                    <span>Manage task</span>
+                </span>
+            </a>
+
+            <a class="sidebar_link" href="#meetings">
+                <span class="sidebar_link_left">
+                    <span class="sidebar_icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="5" width="16" height="15" rx="2"></rect>
+                            <path d="M8 3v4"></path>
+                            <path d="M16 3v4"></path>
+                            <path d="M4 10h16"></path>
+                        </svg>
+                    </span>
+                    <span>Manage meetings</span>
+                </span>
+            </a>
+
+            <a class="sidebar_link" href="#disputes">
+                <span class="sidebar_link_left">
+                    <span class="sidebar_icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M12 8v5"></path>
+                            <path d="M12 16h.01"></path>
+                        </svg>
+                    </span>
+                    <span>Disputes</span>
+                </span>
+            </a>
+
+            <a class="sidebar_link" href="#invoices">
+                <span class="sidebar_link_left">
+                    <span class="sidebar_icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="5" width="16" height="13" rx="2"></rect>
+                            <path d="M4 10h16"></path>
+                        </svg>
+                    </span>
+                    <span>Invoices</span>
+                </span>
+            </a>
+
+            <a class="sidebar_link" href="#notifications">
+                <span class="sidebar_link_left">
+                    <span class="sidebar_icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M15 17H5l1.5-1.5A3 3 0 0 0 7.4 14V11a4.6 4.6 0 0 1 9.2 0v3c0 .7.3 1.4.8 1.9L19 17h-4">
+                            </path>
+                            <path d="M10 18a2 2 0 0 0 4 0"></path>
+                        </svg>
+                    </span>
+                    <span>Notifications</span>
+                </span>
+                <span class="sidebar_badge">3</span>
+            </a>
+
+            <a class="sidebar_link" href="#messages">
+                <span class="sidebar_link_left">
+                    <span class="sidebar_icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H9l-6 4V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </span>
+                    <span>Messages</span>
+                </span>
+            </a>
+        </nav>
+
+        <div class="sidebar_footer">
+            <div class="sidebar_balance">
+                <span>Account balance:</span>
+                <strong>$1,080</strong>
+            </div>
+
+            <a class="sidebar_logout" href="/index.html">Logout</a>
+        </div>
+    </aside>
+
+    <main class="dashboard_main create_gig_main">
+        <header class="dashboard_topbar">
+            <div class="dashboard_branding">
+                <img class="dashboard_logo" src="/Assests/logo.png" alt="Mini Freelancer Hub Logo">
+                <div class="dashboard_brand">Mini Freelancer Hub</div>
+            </div>
+
+            <div class="dashboard_actions">
+                <button class="topbar_icon_button" type="button" aria-label="Notifications">
+                    <img src="/Assests/notification_icon.png" alt="Notifications">
+                    <span>3</span>
+                </button>
+                <button class="topbar_icon_button" type="button" aria-label="Messages">
+                    <img src="/Assests/message_icon.png" alt="Messages">
+                </button>
+                <div class="topbar_profile" id="topbarProfile">SHS</div>
+            </div>
+        </header>
+
+        <section class="create_gig_shell">
+            <nav class="gig_tabs" aria-label="Create gig steps">
+                <button class="gig_tab active" type="button" data-tab="introduction">Task introduction</button>
+                <button class="gig_tab" type="button" data-tab="pricing">Task pricing</button>
+                <button class="gig_tab" type="button" data-tab="media">Media/Attachments</button>
+                <button class="gig_tab" type="button" data-tab="faq">Common FAQ's</button>
+            </nav>
+
+            <div class="gig_panel_wrap">
+                <form class="gig_form" id="createGigForm" novalidate>
+                    <section class="gig_panel active" data-panel="introduction">
+                        <div class="field_heading_row">
+                            <label for="taskTitle">Add task title:</label>
+                            <button class="ai_write_button" type="button" id="aiTitleButton">Write with AI</button>
+                        </div>
+                        <input id="taskTitle" name="taskTitle" type="text" placeholder="Enter your task title" required>
+
+                        <label for="taskCategory">Choose category:</label>
+                        <select id="taskCategory" name="taskCategory" required>
+                            <option value="">Choose category</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="Content Writing">Content Writing</option>
+                        </select>
+
+                        <label for="taskCountry">Country:</label>
+                        <select id="taskCountry" name="taskCountry" required>
+                            <option value="">Choose country</option>
+                            <option value="Bangladesh">Bangladesh</option>
+                            <option value="United States">United States</option>
+                            <option value="United Kingdom">United Kingdom</option>
+                            <option value="Canada">Canada</option>
+                        </select>
+
+                        <div class="field_heading_row">
+                            <label for="taskIntroduction">Task introduction</label>
+                            <button class="ai_write_button" type="button" id="aiIntroButton">Write with AI</button>
+                        </div>
+                        <div class="editor_shell">
+                            <div class="editor_toolbar">
+                                <span>Paragraph</span>
+                                <span>B</span>
+                                <span>I</span>
+                                <span>U</span>
+                                <span>\"</span>
+                                <span>•</span>
+                                <span>1.</span>
+                            </div>
+                            <textarea id="taskIntroduction" name="taskIntroduction" rows="10" required></textarea>
+                        </div>
+
+                        <label for="taskTags">Tags:</label>
+                        <input id="taskTags" name="taskTags" type="text" placeholder="Add tags and press Enter">
+                        <div id="tagList" class="tag_list"></div>
+                    </section>
+
+                    <section class="gig_panel" data-panel="pricing">
+                        <div class="panel_intro">
+                            <h2>Task pricing</h2>
+                            <p>Set your budget and delivery timeline for this gig.</p>
+                        </div>
+
+                        <div class="field_split">
+                            <div>
+                                <label for="priceType">Pricing type:</label>
+                                <select id="priceType" name="priceType" required>
+                                    <option value="Fixed">Fixed price</option>
+                                    <option value="Hourly">Hourly rate</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="deliveryTime">Delivery time:</label>
+                                <select id="deliveryTime" name="deliveryTime" required>
+                                    <option value="">Choose duration</option>
+                                    <option value="3 days">3 days</option>
+                                    <option value="7 days">7 days</option>
+                                    <option value="14 days">14 days</option>
+                                    <option value="30 days">30 days</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field_split">
+                            <div>
+                                <label for="minBudget">Minimum budget ($)</label>
+                                <input id="minBudget" name="minBudget" type="number" min="1"
+                                    placeholder="Enter min budget" required>
+                            </div>
+
+                            <div>
+                                <label for="maxBudget">Maximum budget ($)</label>
+                                <input id="maxBudget" name="maxBudget" type="number" min="1"
+                                    placeholder="Enter max budget" required>
+                            </div>
+                        </div>
+
+                        <p class="helper_text">Buyers will see this budget range before sending an offer.</p>
+                    </section>
+
+                    <section class="gig_panel" data-panel="media">
+                        <div class="panel_intro">
+                            <h2>Media / Attachments</h2>
+                            <p>Upload reference files or sample media for your gig.</p>
+                        </div>
+
+                        <label class="upload_box" for="gigAttachments">
+                            <input id="gigAttachments" name="gigAttachments" type="file" multiple>
+                            <span>Click to upload files or drag and drop</span>
+                            <small>PNG, JPG, PDF, DOCX up to 5 files</small>
+                        </label>
+
+                        <ul id="attachmentList" class="attachment_list"></ul>
+                    </section>
+
+                    <section class="gig_panel" data-panel="faq">
+                        <div class="panel_intro">
+                            <h2>Common FAQ's</h2>
+                            <p>Add a few common questions and answers for buyers.</p>
+                        </div>
+
+                        <div id="faqList" class="faq_list"></div>
+
+                        <button id="addFaqButton" class="outline_button" type="button">+ Add FAQ</button>
+                    </section>
+
+                    <footer class="panel_footer">
+                        <p id="saveMessage">Click "Save &amp; Continue" to add latest changes made by you</p>
+                        <button class="save_continue_button" type="submit">Save &amp; Continue</button>
+                    </footer>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="/scripts/user-session.js"></script>
+    <script src="/scripts/sidebar-menu.js"></script>
+    <!-- <script src="/scripts/create-project.js"></script> -->
+    <script src="/scripts/create-gig.js"></script>
+</body>
+
+</html>
